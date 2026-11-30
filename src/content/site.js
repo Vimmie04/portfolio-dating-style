@@ -20,6 +20,12 @@ export const profile = {
   },
   intro:
     'I create thoughtful digital experiences that help brands stand out through clean design, purposeful interactions and seamless development.',
+  /** "About me" at the top of the About section (Green Flags). First paragraph is the lead; the last is the sign-off. */
+  about: [
+    'I’m a UI/UX and visual designer who enjoys creating digital products, brand identities, and thoughtful user experiences. I’m curious about how things work, feel, and come together, and I enjoy turning complex ideas into intuitive, engaging designs.',
+    'My approach blends creative thinking with problem-solving, attention to detail, and a constant willingness to experiment. I believe good design isn’t just about making things look better, but making them make sense, feel right, and leave a lasting impression.',
+    'Always exploring, always creating, and rarely running out of ideas.',
+  ],
   photo: {
     src: '/images/vimmie.webp',
     width: 1127,

@@ -9,6 +9,47 @@
   gap: 40px;
 }
 
+/* About me: opens the section the "About" tab scrolls to */
+.flags__about {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 0 56px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--line-2);
+}
+
+.flags__about-label {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.flags__about-lead {
+  margin: 0;
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.45;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.flags__about-body {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.flags__about-body p {
+  margin: 0;
+}
+
+.flags__about-signoff {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .flags__head {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -339,8 +380,18 @@
 
 /* ── Responsive ────────────────────────────────────────── */
 @media (max-width: 899px) {
-  .flags__head {
+  .flags__head,
+  .flags__about {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flags__about {
+    gap: 16px;
+    padding-bottom: 32px;
+  }
+
+  .flags__about-label {
+    margin-bottom: 0;
   }
 
   .flags__lede {

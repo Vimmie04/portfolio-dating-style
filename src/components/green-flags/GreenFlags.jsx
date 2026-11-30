@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { greenFlags, interests, microcopy, tools } from '../../content/site.js';
+import { greenFlags, interests, microcopy, profile, tools } from '../../content/site.js';
 import PixelSprite from '../pixel/PixelSprite.jsx';
 import PromptCard from '../prompts/PromptCard.jsx';
 import { useToast } from '../toast/Toast.jsx';
@@ -132,6 +132,20 @@ export default function GreenFlags() {
   return (
     <section id="green-flags" className="flags" aria-labelledby="flags-title">
       <div className="container flags__grid">
+        {/* About me: the lead paragraph on the left, the rest and the sign-off on the right */}
+        <motion.div id="about" className="flags__about" aria-labelledby="about-title" {...reveal}>
+          <p id="about-title" className="section-label flags__about-label">
+            About me
+          </p>
+          <p className="flags__about-lead">{profile.about[0]}</p>
+          <div className="flags__about-body">
+            {profile.about.slice(1, -1).map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+            <p className="flags__about-signoff">{profile.about.at(-1)}</p>
+          </div>
+        </motion.div>
+
         <motion.header className="flags__head" {...reveal}>
           <div>
             <p className="section-label">
