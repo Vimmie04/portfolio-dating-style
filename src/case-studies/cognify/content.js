@@ -237,5 +237,5 @@ export const cognify = {
     ],
   },
 
-  next: { label: 'Next profile', title: 'Mother First', text: 'A service for first-time mothers through pregnancy.', to: '/#project-mother-first' },
+  next: { label: 'Next profile', title: 'Mother First', text: 'A service for first-time mothers through pregnancy.', to: '/work/mother-first' },
 };

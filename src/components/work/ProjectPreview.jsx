@@ -8,6 +8,7 @@ const COVERS = {
   'team-forge': lazy(() => import('./covers/TeamForgeCover.jsx')),
   csync: lazy(() => import('./covers/CsyncCover.jsx')),
   cognify: lazy(() => import('./covers/CognifyCover.jsx')),
+  'mother-first': lazy(() => import('./covers/MotherFirstCover.jsx')),
 };
 
 /* Drawn wireframe previews, shown until a real thumbnail is added. Decorative only. */

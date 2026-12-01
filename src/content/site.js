@@ -207,16 +207,11 @@ export const projects = [
       'A service designed to support first-time pregnant women through their pregnancy journey, with guidance, resources and support at every stage.',
     tagline: 'In it for the whole nine months. I make a first pregnancy feel a little less like guesswork.',
     tags: ['Service Design', 'Healthcare', 'User Research'],
-    href: '',
+    href: '/work/mother-first',
     thumbnail: '',
     preview: 'journey',
     tone: 'tint',
-    // Still in progress: the cover shows these words instead of any mockup
-    comingSoon: {
-      label: 'Coming soon',
-      purpose: 'Guidance, resources and support at every stage of pregnancy.',
-      audience: 'First-time pregnant women.',
-    },
+    // The cover plays the one public flow (asking a question); the full project is on Behance
   },
 ];
 
